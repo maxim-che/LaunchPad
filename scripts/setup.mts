@@ -46,8 +46,5 @@ Ready. Frontends checked out: ${presentFrontends()
 
   yarn seed              import the demo content
   yarn dev               Strapi + Next      (default)
-  yarn dev:astro         Strapi + Astro
-  yarn dev:nuxt          Strapi + Nuxt
-  yarn dev:tanstack      Strapi + TanStack
   yarn use <framework>   set the admin Preview button's target
 `);
